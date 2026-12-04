@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp">
+    <Button android:id="@+id/pick" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Chọn file phụ đề (.txt / .srt)" android:textAllCaps="false" />
+    <Button android:id="@+id/export" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Xuất video MP4 giọng đọc" android:textAllCaps="false" android:enabled="false" />
+    <TextView android:id="@+id/status" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:paddingTop="12dp" android:paddingBottom="12dp"
+        android:text="Chưa chọn file phụ đề" android:textIsSelectable="true" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <TextView android:id="@+id/preview" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textIsSelectable="true" android:textSize="16sp" />
+    </ScrollView>
+</LinearLayout>
